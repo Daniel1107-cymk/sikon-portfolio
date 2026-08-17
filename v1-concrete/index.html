@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PT. SARANA INDO KONSTRUKSI</title>
+<meta name="description" content="Kontraktor umum untuk proyek gedung, industri, dan infrastruktur di seluruh Indonesia.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a class="brand" href="#top">
+    <!-- decorative: the wordmark beside it carries the name.
+         onerror hides it rather than showing a broken-image icon. -->
+    <img class="brand__mark" src="assets/logo.png" alt="" width="44" height="44"
+         onerror="this.style.display='none'">
+    <span class="brand__text">
+      <span class="brand__short">SIKon</span>
+      <span class="brand__legal">PT. Sarana Indo Konstruksi</span>
+    </span>
+  </a>
+
+  <nav class="nav__links" aria-label="Utama">
+    <a href="#tentang" data-i18n="nav.about">Tentang</a>
+    <a href="#layanan" data-i18n="nav.services">Layanan</a>
+    <a href="#proyek" data-i18n="nav.projects">Proyek</a>
+    <a href="#proses" data-i18n="nav.process">Proses</a>
+  </nav>
+
+  <div class="nav__actions">
+    <button id="langBtn" class="lang" type="button" data-i18n="lang.next" data-i18n-attr="" aria-label="Switch to English">EN</button>
+    <a class="btn btn--solid" href="#kontak" data-i18n="cta.contact">Hubungi Kami</a>
+  </div>
+
+  <details class="menu">
+    <summary aria-label="Menu"><span></span><span></span></summary>
+    <nav class="menu__panel" aria-label="Menu">
+      <a href="#tentang" data-i18n="nav.about">Tentang</a>
+      <a href="#layanan" data-i18n="nav.services">Layanan</a>
+      <a href="#proyek" data-i18n="nav.projects">Proyek</a>
+      <a href="#proses" data-i18n="nav.process">Proses</a>
+      <a href="#kontak" data-i18n="cta.contact">Hubungi Kami</a>
+    </nav>
+  </details>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__copy">
+    <p class="hero__legal">PT. SARANA INDO KONSTRUKSI</p>
+
+    <h1 class="hero__title">
+      <span class="line" style="--i:0"><span data-i18n="hero.l1">Beton, baja,</span></span>
+      <span class="line" style="--i:1"><span data-i18n="hero.l2">tepat waktu.</span></span>
+    </h1>
+
+    <p class="hero__sub" data-i18n="hero.sub">Kontraktor umum untuk proyek gedung, industri, dan infrastruktur di seluruh Indonesia. Berdiri sejak 2009.</p>
+
+    <div class="hero__cta">
+      <a class="btn btn--solid" href="#proyek" data-i18n="cta.projects">Lihat Proyek</a>
+      <a class="btn btn--ghost" href="#kontak" data-i18n="cta.contact">Hubungi Kami</a>
+    </div>
+  </div>
+
+  <div class="hero__photo">
+    <!-- TODO: replace with a real SIKon site photograph, portrait crop, min 1200x1500 -->
+    <img src="https://picsum.photos/seed/sikon-hero-tower-site/1200/1500" alt="" width="1200" height="1500" fetchpriority="high">
+  </div>
+</section>
+
+<!-- ============ CREDENTIALS ============ -->
+<section class="stats" id="tentang">
+  <!-- TODO: every figure below is a placeholder. Replace with audited company numbers. -->
+  <div class="stat reveal" style="--i:0">
+    <span class="stat__num">2009</span>
+    <span class="stat__label" data-i18n="stat.since">Tahun berdiri</span>
+  </div>
+  <div class="stat reveal" style="--i:1">
+    <span class="stat__num">120</span>
+    <span class="stat__label" data-i18n="stat.projects">Proyek diselesaikan</span>
+  </div>
+  <div class="stat reveal" style="--i:2">
+    <span class="stat__num">B1</span>
+    <span class="stat__label" data-i18n="stat.sbu">Kualifikasi SBU</span>
+  </div>
+  <div class="stat reveal" style="--i:3">
+    <span class="stat__num">40</span>
+    <span class="stat__label" data-i18n="stat.staff">Tenaga ahli bersertifikat</span>
+  </div>
+</section>
+
+<!-- ============ CAPABILITIES ============ -->
+<section class="caps" id="layanan">
+  <h2 class="caps__title reveal" data-i18n="caps.title">Yang kami kerjakan</h2>
+
+  <div class="bento">
+    <article class="cell cell--lead reveal" style="--i:0">
+      <!-- TODO: replace with a real building-construction photo -->
+      <img src="https://picsum.photos/seed/sikon-building-frame/1400/900" alt="" loading="lazy">
+      <div class="cell__body">
+        <h3 data-i18n="cap.1.t">Konstruksi Gedung</h3>
+        <p data-i18n="cap.1.d">Perkantoran, rumah sakit, kampus, dan hunian bertingkat. Dari pondasi sampai serah terima kunci.</p>
+      </div>
+    </article>
+
+    <article class="cell cell--red reveal" style="--i:1">
+      <div class="cell__body">
+        <h3 data-i18n="cap.2.t">Sipil &amp; Infrastruktur</h3>
+        <p data-i18n="cap.2.d">Jalan, jembatan, drainase, dan pekerjaan tanah untuk kawasan industri.</p>
+      </div>
+    </article>
+
+    <article class="cell reveal" style="--i:2">
+      <div class="cell__body">
+        <h3 data-i18n="cap.3.t">Mekanikal &amp; Elektrikal</h3>
+        <p data-i18n="cap.3.d">Instalasi daya, tata udara, plumbing, dan sistem proteksi kebakaran.</p>
+      </div>
+    </article>
+
+    <article class="cell cell--photo reveal" style="--i:3">
+      <!-- TODO: replace with a real interior fit-out photo -->
+      <img src="https://picsum.photos/seed/sikon-interior-fitout/900/900" alt="" loading="lazy">
+      <div class="cell__body">
+        <h3 data-i18n="cap.4.t">Renovasi &amp; Fit-Out</h3>
+        <p data-i18n="cap.4.d">Perombakan ruang kerja dan ritel tanpa menghentikan operasi penghuni.</p>
+      </div>
+    </article>
+
+    <article class="cell reveal" style="--i:4">
+      <div class="cell__body">
+        <h3 data-i18n="cap.5.t">Rancang Bangun</h3>
+        <p data-i18n="cap.5.d">Satu kontrak untuk perencanaan dan pelaksanaan. Satu pihak yang bertanggung jawab.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ PROJECT SHOWCASE ============ -->
+<section class="showcase" id="proyek">
+  <div class="showcase__viewport">
+    <div class="showcase__head">
+      <p class="eyebrow" data-i18n="work.eyebrow">Proyek terpilih</p>
+      <h2 data-i18n="work.title">Sudah berdiri, sudah dipakai.</h2>
+    </div>
+
+    <div class="showcase__track">
+      <!-- TODO: every project below is placeholder content. Replace names, clients, photos. -->
+      <article class="slide">
+        <img src="https://picsum.photos/seed/sikon-menara-cakrawala/1100/1400" alt="" loading="lazy">
+        <div class="slide__meta">
+          <h3>Menara Cakrawala</h3>
+          <dl>
+            <div><dt data-i18n="f.type">Jenis</dt><dd data-i18n="p1.type">Gedung perkantoran, 24 lantai</dd></div>
+            <div><dt data-i18n="f.loc">Lokasi</dt><dd>Jakarta Selatan</dd></div>
+            <div><dt data-i18n="f.year">Tahun</dt><dd>2023</dd></div>
+            <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p1.scope">Struktur, arsitektur, dan MEP</dd></div>
+          </dl>
+          <button class="slide__open" data-modal="pm-1" data-i18n="cta.detail">Lihat detail</button>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="https://picsum.photos/seed/sikon-gudang-wanaraja/1100/1400" alt="" loading="lazy">
+        <div class="slide__meta">
+          <h3>Gudang Logistik Wanaraja</h3>
+          <dl>
+            <div><dt data-i18n="f.type">Jenis</dt><dd data-i18n="p2.type">Pergudangan, bentang 42 meter</dd></div>
+            <div><dt data-i18n="f.loc">Lokasi</dt><dd>Cikarang, Bekasi</dd></div>
+            <div><dt data-i18n="f.year">Tahun</dt><dd>2022</dd></div>
+            <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p2.scope">Rancang bangun, struktur baja</dd></div>
+          </dl>
+          <button class="slide__open" data-modal="pm-2" data-i18n="cta.detail">Lihat detail</button>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="https://picsum.photos/seed/sikon-jembatan-progo/1100/1400" alt="" loading="lazy">
+        <div class="slide__meta">
+          <h3>Jembatan Kali Progo</h3>
+          <dl>
+            <div><dt data-i18n="f.type">Jenis</dt><dd data-i18n="p3.type">Jembatan beton pratekan</dd></div>
+            <div><dt data-i18n="f.loc">Lokasi</dt><dd>Kulon Progo, DIY</dd></div>
+            <div><dt data-i18n="f.year">Tahun</dt><dd>2021</dd></div>
+            <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p3.scope">Pekerjaan sipil dan pondasi tiang</dd></div>
+          </dl>
+          <button class="slide__open" data-modal="pm-3" data-i18n="cta.detail">Lihat detail</button>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="https://picsum.photos/seed/sikon-rs-sentra-medika/1100/1400" alt="" loading="lazy">
+        <div class="slide__meta">
+          <h3>RSUD Sentra Medika</h3>
+          <dl>
+            <div><dt data-i18n="f.type">Jenis</dt><dd data-i18n="p4.type">Sayap rawat inap, 6 lantai</dd></div>
+            <div><dt data-i18n="f.loc">Lokasi</dt><dd>Semarang, Jawa Tengah</dd></div>
+            <div><dt data-i18n="f.year">Tahun</dt><dd>2024</dd></div>
+            <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p4.scope">Struktur, arsitektur, gas medis</dd></div>
+          </dl>
+          <button class="slide__open" data-modal="pm-4" data-i18n="cta.detail">Lihat detail</button>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="https://picsum.photos/seed/sikon-pabrik-nusa-andalan/1100/1400" alt="" loading="lazy">
+        <div class="slide__meta">
+          <h3>Pabrik Tekstil Nusa Andalan</h3>
+          <dl>
+            <div><dt data-i18n="f.type">Jenis</dt><dd data-i18n="p5.type">Fasilitas produksi dan utilitas</dd></div>
+            <div><dt data-i18n="f.loc">Lokasi</dt><dd>Karawang, Jawa Barat</dd></div>
+            <div><dt data-i18n="f.year">Tahun</dt><dd>2020</dd></div>
+            <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p5.scope">Sipil, struktur baja, elektrikal</dd></div>
+          </dl>
+          <button class="slide__open" data-modal="pm-5" data-i18n="cta.detail">Lihat detail</button>
+        </div>
+      </article>
+    </div>
+
+    <!-- How far through the pan you are. Only rendered in pinned mode; the
+         fallback carousel already has a native scrollbar. -->
+    <div class="showcase__rail" aria-hidden="true"><span></span></div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="proses">
+  <h2 class="process__title reveal" data-i18n="proc.title">Bagaimana proyek berjalan</h2>
+
+  <ol class="steps">
+    <span class="steps__rule" aria-hidden="true"></span>
+    <li class="step reveal" style="--i:0">
+      <h3 data-i18n="proc.1.t">Survei</h3>
+      <p data-i18n="proc.1.d">Peninjauan lokasi, uji tanah, dan pengukuran topografi sebelum satu angka pun ditulis.</p>
+    </li>
+    <li class="step reveal" style="--i:1">
+      <h3 data-i18n="proc.2.t">Rancang</h3>
+      <p data-i18n="proc.2.d">Gambar kerja, perhitungan struktur, dan rencana anggaran biaya yang bisa diaudit.</p>
+    </li>
+    <li class="step reveal" style="--i:2">
+      <h3 data-i18n="proc.3.t">Bangun</h3>
+      <p data-i18n="proc.3.d">Pelaksanaan lapangan dengan pengawasan mutu dan laporan K3 harian.</p>
+    </li>
+    <li class="step reveal" style="--i:3">
+      <h3 data-i18n="proc.4.t">Serah Terima</h3>
+      <p data-i18n="proc.4.d">Uji fungsi, dokumen as-built lengkap, dan masa pemeliharaan yang tertulis di kontrak.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ CLIENTS ============ -->
+<section class="clients">
+  <h2 class="clients__title reveal" data-i18n="cli.title">Dipercaya oleh</h2>
+  <!-- TODO: replace these monograms with real client logo files once permission is cleared. -->
+  <ul class="clients__wall reveal">
+    <li><svg viewBox="0 0 64 64" role="img" aria-label="Graha Wanaraja"><rect width="64" height="64" fill="none"/><text x="32" y="41" text-anchor="middle">GW</text></svg></li>
+    <li><svg viewBox="0 0 64 64" role="img" aria-label="Pertiwi Energi"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2"/><text x="32" y="41" text-anchor="middle">PE</text></svg></li>
+    <li><svg viewBox="0 0 64 64" role="img" aria-label="Bank Sentala"><rect x="4" y="4" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2"/><text x="32" y="41" text-anchor="middle">BS</text></svg></li>
+    <li><svg viewBox="0 0 64 64" role="img" aria-label="Andalan Logistik"><text x="32" y="41" text-anchor="middle">AL</text></svg></li>
+    <li><svg viewBox="0 0 64 64" role="img" aria-label="Kimia Nusa Timur"><polygon points="32,3 58,18 58,46 32,61 6,46 6,18" fill="none" stroke="currentColor" stroke-width="2"/><text x="32" y="41" text-anchor="middle">KN</text></svg></li>
+    <li><svg viewBox="0 0 64 64" role="img" aria-label="Universitas Bina Cakra"><text x="32" y="41" text-anchor="middle">UBC</text></svg></li>
+  </ul>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="kontak">
+  <div class="contact__inner">
+    <h2 class="contact__title" data-i18n="con.title">Siap membahas proyek Anda.</h2>
+    <p class="contact__sub" data-i18n="con.sub">Kirim gambar atau kerangka acuan kerja. Kami balas dengan estimasi awal dalam dua hari kerja.</p>
+
+    <!-- TODO: replace the WhatsApp number, email, phone, and address with real company details. -->
+    <a class="btn btn--invert" href="https://wa.me/62215550100" data-i18n="cta.wa">Chat via WhatsApp</a>
+
+    <dl class="contact__details">
+      <div><dt data-i18n="con.email">Surel</dt><dd><a href="mailto:proyek@sikon.co.id">proyek@sikon.co.id</a></dd></div>
+      <div><dt data-i18n="con.phone">Telepon</dt><dd><a href="tel:+62215550100">+62 21 555 0100</a></dd></div>
+      <div><dt data-i18n="con.office">Kantor</dt><dd>Jl. Raya Pasar Minggu No. 48<br>Jakarta Selatan 12740</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer class="foot">
+  <p>PT. SARANA INDO KONSTRUKSI</p>
+  <p data-i18n="foot.rights">Seluruh hak cipta dilindungi.</p>
+</footer>
+
+<!-- ============ PROJECT MODALS ============
+     Native <dialog>. showModal() gives focus trapping, Escape to close, an
+     inert background, and top-layer stacking for free, so no modal library.
+     Kept at end of body: the top layer ignores DOM position anyway, and this
+     keeps them clear of the showcase's overflow:clip container.
+     TODO: replace all gallery photos below with real project photography.
+     Alt text is empty because these placeholders carry no information beyond
+     the heading and details beside them. Give real photos real alt text. -->
+
+<dialog class="pm" id="pm-1">
+  <div class="pm__inner">
+    <button class="pm__close" type="button" aria-label="Tutup" data-i18n="a.close" data-i18n-attr="aria-label">&times;</button>
+    <h3>Menara Cakrawala</h3>
+    <dl class="pm__facts">
+      <div><dt data-i18n="f.loc">Lokasi</dt><dd>Jakarta Selatan</dd></div>
+      <div><dt data-i18n="f.year">Tahun</dt><dd>2023</dd></div>
+      <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p1.scope">Struktur, arsitektur, dan MEP</dd></div>
+    </dl>
+    <p class="pm__desc" data-i18n="p1.desc">Gedung perkantoran 24 lantai dengan dua lantai basement. Pekerjaan mencakup pondasi bore pile, struktur beton, fasad, dan seluruh instalasi mekanikal elektrikal.</p>
+    <div class="pm__gallery">
+      <img src="https://picsum.photos/seed/sikon-menara-cakrawala/1400/900" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-menara-cakrawala-b/900/700" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-menara-cakrawala-c/900/700" alt="" loading="lazy">
+    </div>
+  </div>
+</dialog>
+
+<dialog class="pm" id="pm-2">
+  <div class="pm__inner">
+    <button class="pm__close" type="button" aria-label="Tutup" data-i18n="a.close" data-i18n-attr="aria-label">&times;</button>
+    <h3>Gudang Logistik Wanaraja</h3>
+    <dl class="pm__facts">
+      <div><dt data-i18n="f.loc">Lokasi</dt><dd>Cikarang, Bekasi</dd></div>
+      <div><dt data-i18n="f.year">Tahun</dt><dd>2022</dd></div>
+      <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p2.scope">Rancang bangun, struktur baja</dd></div>
+    </dl>
+    <p class="pm__desc" data-i18n="p2.desc">Gudang distribusi dengan bentang bebas 42 meter tanpa kolom tengah, sehingga seluruh lantai dapat dipakai untuk penyimpanan rak tinggi. Diselesaikan dalam satu kontrak rancang bangun.</p>
+    <div class="pm__gallery">
+      <img src="https://picsum.photos/seed/sikon-gudang-wanaraja/1400/900" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-gudang-wanaraja-b/900/700" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-gudang-wanaraja-c/900/700" alt="" loading="lazy">
+    </div>
+  </div>
+</dialog>
+
+<dialog class="pm" id="pm-3">
+  <div class="pm__inner">
+    <button class="pm__close" type="button" aria-label="Tutup" data-i18n="a.close" data-i18n-attr="aria-label">&times;</button>
+    <h3>Jembatan Kali Progo</h3>
+    <dl class="pm__facts">
+      <div><dt data-i18n="f.loc">Lokasi</dt><dd>Kulon Progo, DIY</dd></div>
+      <div><dt data-i18n="f.year">Tahun</dt><dd>2021</dd></div>
+      <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p3.scope">Pekerjaan sipil dan pondasi tiang</dd></div>
+    </dl>
+    <p class="pm__desc" data-i18n="p3.desc">Jembatan beton pratekan yang dikerjakan pada musim hujan, dengan pemancangan di dasar sungai dan pengalihan arus sementara. Dibuka untuk lalu lintas sesuai jadwal kontrak.</p>
+    <div class="pm__gallery">
+      <img src="https://picsum.photos/seed/sikon-jembatan-progo/1400/900" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-jembatan-progo-b/900/700" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-jembatan-progo-c/900/700" alt="" loading="lazy">
+    </div>
+  </div>
+</dialog>
+
+<dialog class="pm" id="pm-4">
+  <div class="pm__inner">
+    <button class="pm__close" type="button" aria-label="Tutup" data-i18n="a.close" data-i18n-attr="aria-label">&times;</button>
+    <h3>RSUD Sentra Medika</h3>
+    <dl class="pm__facts">
+      <div><dt data-i18n="f.loc">Lokasi</dt><dd>Semarang, Jawa Tengah</dd></div>
+      <div><dt data-i18n="f.year">Tahun</dt><dd>2024</dd></div>
+      <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p4.scope">Struktur, arsitektur, gas medis</dd></div>
+    </dl>
+    <p class="pm__desc" data-i18n="p4.desc">Sayap rawat inap enam lantai yang dibangun di samping bangunan rumah sakit yang tetap beroperasi. Pekerjaan diatur agar kebisingan dan lalu lintas material tidak mengganggu pelayanan pasien.</p>
+    <div class="pm__gallery">
+      <img src="https://picsum.photos/seed/sikon-rs-sentra-medika/1400/900" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-rs-sentra-medika-b/900/700" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-rs-sentra-medika-c/900/700" alt="" loading="lazy">
+    </div>
+  </div>
+</dialog>
+
+<dialog class="pm" id="pm-5">
+  <div class="pm__inner">
+    <button class="pm__close" type="button" aria-label="Tutup" data-i18n="a.close" data-i18n-attr="aria-label">&times;</button>
+    <h3>Pabrik Tekstil Nusa Andalan</h3>
+    <dl class="pm__facts">
+      <div><dt data-i18n="f.loc">Lokasi</dt><dd>Karawang, Jawa Barat</dd></div>
+      <div><dt data-i18n="f.year">Tahun</dt><dd>2020</dd></div>
+      <div><dt data-i18n="f.scope">Lingkup</dt><dd data-i18n="p5.scope">Sipil, struktur baja, elektrikal</dd></div>
+    </dl>
+    <p class="pm__desc" data-i18n="p5.desc">Fasilitas produksi beserta gedung utilitas, instalasi pengolahan air limbah, dan gardu listrik. Pondasi mesin dirancang untuk menahan getaran alat tenun.</p>
+    <div class="pm__gallery">
+      <img src="https://picsum.photos/seed/sikon-pabrik-nusa-andalan/1400/900" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-pabrik-nusa-andalan-b/900/700" alt="" loading="lazy">
+      <img src="https://picsum.photos/seed/sikon-pabrik-nusa-andalan-c/900/700" alt="" loading="lazy">
+    </div>
+  </div>
+</dialog>
+
+<script>
+/* ponytail: copy lives in one object instead of a duplicated en.html.
+   Both languages sit side by side, so editing a string means editing one place. */
+const COPY = {
+  id: {
+    "nav.about":"Tentang", "nav.services":"Layanan", "nav.projects":"Proyek", "nav.process":"Proses",
+    "cta.contact":"Hubungi Kami", "cta.projects":"Lihat Proyek", "cta.wa":"Chat via WhatsApp",
+    "cta.detail":"Lihat detail", "a.close":"Tutup",
+    "lang.next":"EN", "lang.aria":"Ganti ke Bahasa Inggris",
+
+    "hero.l1":"Beton, baja,",
+    "hero.l2":"tepat waktu.",
+    "hero.sub":"Kontraktor umum untuk proyek gedung, industri, dan infrastruktur di seluruh Indonesia. Berdiri sejak 2009.",
+
+    "stat.since":"Tahun berdiri", "stat.projects":"Proyek diselesaikan",
+    "stat.sbu":"Kualifikasi SBU", "stat.staff":"Tenaga ahli bersertifikat",
+
+    "caps.title":"Yang kami kerjakan",
+    "cap.1.t":"Konstruksi Gedung", "cap.1.d":"Perkantoran, rumah sakit, kampus, dan hunian bertingkat. Dari pondasi sampai serah terima kunci.",
+    "cap.2.t":"Sipil & Infrastruktur", "cap.2.d":"Jalan, jembatan, drainase, dan pekerjaan tanah untuk kawasan industri.",
+    "cap.3.t":"Mekanikal & Elektrikal", "cap.3.d":"Instalasi daya, tata udara, plumbing, dan sistem proteksi kebakaran.",
+    "cap.4.t":"Renovasi & Fit-Out", "cap.4.d":"Perombakan ruang kerja dan ritel tanpa menghentikan operasi penghuni.",
+    "cap.5.t":"Rancang Bangun", "cap.5.d":"Satu kontrak untuk perencanaan dan pelaksanaan. Satu pihak yang bertanggung jawab.",
+
+    "work.eyebrow":"Proyek terpilih", "work.title":"Sudah berdiri, sudah dipakai.",
+    "f.type":"Jenis", "f.loc":"Lokasi", "f.year":"Tahun", "f.scope":"Lingkup",
+    "p1.type":"Gedung perkantoran, 24 lantai", "p1.scope":"Struktur, arsitektur, dan MEP",
+    "p2.type":"Pergudangan, bentang 42 meter", "p2.scope":"Rancang bangun, struktur baja",
+    "p3.type":"Jembatan beton pratekan", "p3.scope":"Pekerjaan sipil dan pondasi tiang",
+    "p4.type":"Sayap rawat inap, 6 lantai", "p4.scope":"Struktur, arsitektur, gas medis",
+    "p5.type":"Fasilitas produksi dan utilitas", "p5.scope":"Sipil, struktur baja, elektrikal",
+    "p1.desc":"Gedung perkantoran 24 lantai dengan dua lantai basement. Pekerjaan mencakup pondasi bore pile, struktur beton, fasad, dan seluruh instalasi mekanikal elektrikal.",
+    "p2.desc":"Gudang distribusi dengan bentang bebas 42 meter tanpa kolom tengah, sehingga seluruh lantai dapat dipakai untuk penyimpanan rak tinggi. Diselesaikan dalam satu kontrak rancang bangun.",
+    "p3.desc":"Jembatan beton pratekan yang dikerjakan pada musim hujan, dengan pemancangan di dasar sungai dan pengalihan arus sementara. Dibuka untuk lalu lintas sesuai jadwal kontrak.",
+    "p4.desc":"Sayap rawat inap enam lantai yang dibangun di samping bangunan rumah sakit yang tetap beroperasi. Pekerjaan diatur agar kebisingan dan lalu lintas material tidak mengganggu pelayanan pasien.",
+    "p5.desc":"Fasilitas produksi beserta gedung utilitas, instalasi pengolahan air limbah, dan gardu listrik. Pondasi mesin dirancang untuk menahan getaran alat tenun.",
+
+    "proc.title":"Bagaimana proyek berjalan",
+    "proc.1.t":"Survei", "proc.1.d":"Peninjauan lokasi, uji tanah, dan pengukuran topografi sebelum satu angka pun ditulis.",
+    "proc.2.t":"Rancang", "proc.2.d":"Gambar kerja, perhitungan struktur, dan rencana anggaran biaya yang bisa diaudit.",
+    "proc.3.t":"Bangun", "proc.3.d":"Pelaksanaan lapangan dengan pengawasan mutu dan laporan K3 harian.",
+    "proc.4.t":"Serah Terima", "proc.4.d":"Uji fungsi, dokumen as-built lengkap, dan masa pemeliharaan yang tertulis di kontrak.",
+
+    "cli.title":"Dipercaya oleh",
+
+    "con.title":"Siap membahas proyek Anda.",
+    "con.sub":"Kirim gambar atau kerangka acuan kerja. Kami balas dengan estimasi awal dalam dua hari kerja.",
+    "con.email":"Surel", "con.phone":"Telepon", "con.office":"Kantor",
+    "foot.rights":"Seluruh hak cipta dilindungi."
+  },
+  en: {
+    "nav.about":"About", "nav.services":"Services", "nav.projects":"Projects", "nav.process":"Process",
+    "cta.contact":"Contact Us", "cta.projects":"View Projects", "cta.wa":"Chat on WhatsApp",
+    "cta.detail":"View details", "a.close":"Close",
+    "lang.next":"ID", "lang.aria":"Switch to Indonesian",
+
+    "hero.l1":"Concrete, steel,",
+    "hero.l2":"on schedule.",
+    "hero.sub":"General contractor for building, industrial, and infrastructure projects across Indonesia. Established 2009.",
+
+    "stat.since":"Year founded", "stat.projects":"Projects delivered",
+    "stat.sbu":"SBU qualification", "stat.staff":"Certified engineers",
+
+    "caps.title":"What we build",
+    "cap.1.t":"Building Construction", "cap.1.d":"Offices, hospitals, campuses, and high-rise housing. Foundation through to handover.",
+    "cap.2.t":"Civil & Infrastructure", "cap.2.d":"Roads, bridges, drainage, and earthworks for industrial estates.",
+    "cap.3.t":"Mechanical & Electrical", "cap.3.d":"Power distribution, HVAC, plumbing, and fire protection systems.",
+    "cap.4.t":"Renovation & Fit-Out", "cap.4.d":"Reworking offices and retail floors without shutting the tenant down.",
+    "cap.5.t":"Design & Build", "cap.5.d":"One contract covering design and delivery. One party accountable for both.",
+
+    "work.eyebrow":"Selected projects", "work.title":"Standing, and in use.",
+    "f.type":"Type", "f.loc":"Location", "f.year":"Year", "f.scope":"Scope",
+    "p1.type":"Office tower, 24 floors", "p1.scope":"Structure, architecture, and MEP",
+    "p2.type":"Warehouse, 42 metre span", "p2.scope":"Design and build, steel structure",
+    "p3.type":"Prestressed concrete bridge", "p3.scope":"Civil works and pile foundations",
+    "p4.type":"Inpatient wing, 6 floors", "p4.scope":"Structure, architecture, medical gas",
+    "p5.type":"Production and utility facility", "p5.scope":"Civil, steel structure, electrical",
+    "p1.desc":"A 24-floor office tower over two basement levels. Work covered bore pile foundations, the concrete frame, the facade, and all mechanical and electrical installation.",
+    "p2.desc":"A distribution warehouse with a 42 metre clear span and no centre columns, so the whole floor plate takes high racking. Delivered under a single design and build contract.",
+    "p3.desc":"A prestressed concrete bridge built through the rainy season, with piling in the riverbed and a temporary diversion of the flow. Opened to traffic on the contract date.",
+    "p4.desc":"A six-floor inpatient wing built alongside a hospital that stayed open throughout. Work was sequenced so noise and material traffic never crossed patient areas.",
+    "p5.desc":"A production hall with its utility building, wastewater treatment plant, and substation. Machine foundations were designed to take the vibration of the looms.",
+
+    "proc.title":"How a project runs",
+    "proc.1.t":"Survey", "proc.1.d":"Site inspection, soil testing, and topographic measurement before a single figure is written.",
+    "proc.2.t":"Design", "proc.2.d":"Working drawings, structural calculations, and a cost plan that survives an audit.",
+    "proc.3.t":"Build", "proc.3.d":"Site execution under quality supervision, with daily safety reporting.",
+    "proc.4.t":"Handover", "proc.4.d":"Commissioning, a complete as-built set, and a defects period written into the contract.",
+
+    "cli.title":"Trusted by",
+
+    "con.title":"Ready to discuss your project.",
+    "con.sub":"Send drawings or a scope of work. We reply with a first-pass estimate within two working days.",
+    "con.email":"Email", "con.phone":"Phone", "con.office":"Office",
+    "foot.rights":"All rights reserved."
+  }
+};
+
+const btn = document.getElementById("langBtn");
+
+function apply(lang) {
+  const dict = COPY[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const t = dict[el.dataset.i18n];
+    if (t == null) return;
+    const attr = el.dataset.i18nAttr;
+    if (attr) el.setAttribute(attr, t); else el.textContent = t;
+  });
+  btn.setAttribute("aria-label", dict["lang.aria"]);
+  localStorage.setItem("sikon-lang", lang);
+}
+
+apply(localStorage.getItem("sikon-lang") || "id");
+
+btn.addEventListener("click", () => {
+  apply(document.documentElement.lang === "id" ? "en" : "id");
+});
+
+/* Scrollbar width, so locking the page behind a modal does not shift it sideways. */
+const measureScrollbar = () => document.documentElement.style.setProperty(
+  "--sbw", (window.innerWidth - document.documentElement.clientWidth) + "px");
+measureScrollbar();
+addEventListener("resize", measureScrollbar);
+
+/* Project modals. Native <dialog> does the hard parts: focus trap, Escape,
+   inert background, top-layer stacking. This only wires open and close. */
+const opens = [...document.querySelectorAll(".slide__open")];
+const showcase = document.querySelector(".showcase");
+const scViewport = document.querySelector(".showcase__viewport");
+
+opens.forEach((btn, i) => {
+  const dlg = document.getElementById(btn.dataset.modal);
+  btn.addEventListener("click", () => {
+    dlg.showModal();
+    window.__lenis?.stop();      // Lenis owns the wheel; hand it back on close
+  });
+  dlg.querySelector(".pm__close").addEventListener("click", () => dlg.close());
+  // Clicks land on the dialog itself only when they miss .pm__inner, i.e. the backdrop.
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  // Fires for every close path, Escape included, so this is the only place to resume.
+  dlg.addEventListener("close", () => window.__lenis?.start());
+
+  /* In pinned mode the track sits inside overflow:clip, so the browser cannot
+     scroll a focused off-screen slide into view. The pan is a pure function of
+     page scroll, so invert it: move the page instead. Tabbing then drives the
+     pan. Skipped when not pinned, where native focus scrolling already works. */
+  btn.addEventListener("focus", () => {
+    if (getComputedStyle(scViewport).position !== "sticky") return;
+    const runway = showcase.offsetHeight - innerHeight;
+    if (runway <= 0) return;
+    // rect + scrollY, not offsetTop: immune to any positioned wrapper appearing later
+    const top = showcase.getBoundingClientRect().top + scrollY;
+    scrollTo({ top: top + runway * (i / (opens.length - 1)) });
+  });
+});
+
+/* ponytail: this used to run inside document.startViewTransition() for a
+   crossfade. Removed. startViewTransition defers its callback until the browser
+   can snapshot the page, so anything that blocks a snapshot blocks the
+   translation itself. Core behaviour should not depend on a decoration, and a
+   root crossfade communicates nothing the button press did not already say. */
+</script>
+
+<!-- ponytail: the only library on the page. Interpolates wheel scrolling so the
+     horizontal project pan glides instead of advancing in notches. No native
+     equivalent exists: scroll-behavior only governs anchor jumps. -->
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+if (window.Lenis && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const lenis = new Lenis({ duration: 1.05, smoothWheel: true });
+  (function raf(t) { lenis.raf(t); requestAnimationFrame(raf); })();
+  window.__lenis = lenis;   // so the modal wiring above can pause it
+}
+</script>
+
+</body>
+</html>
